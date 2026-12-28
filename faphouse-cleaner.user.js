@@ -13,7 +13,7 @@
 // @name:zh-CN   FapHouse – 隐藏高级、付费、Ultra 和 VR 视频
 // @name:ko      FapHouse – 프리미엄, 유료, Ultra, VR 동영상 숨기기
 // @namespace    http://tampermonkey.net/
-// @version      1.14
+// @version      1.15
 // @description  Clean up the FapHouse feed: hide premium, paid, Ultra and VR videos, watched and ignored videos, blocked channels and ads. Controlled from a small panel.
 // @description:ru Чистит ленту FapHouse: скрывает премиум, платные, Ultra и VR видео, просмотренные и игнорируемые видео, заблокированные каналы и рекламу. Всё настраивается в маленькой панели.
 // @description:uk Очищає стрічку FapHouse: приховує преміум, платні, Ultra і VR відео, переглянуті та ігноровані відео, заблоковані канали й рекламу. Усе налаштовується в маленькій панелі.
@@ -29,10 +29,10 @@
 // @description:ko FapHouse 피드를 정리합니다. 프리미엄, 유료, Ultra, VR 동영상, 시청한 동영상과 무시한 동영상, 차단한 채널, 광고를 숨깁니다. 작은 패널에서 모두 설정할 수 있습니다.
 // @author       Common-Fool
 // @license      MIT
-// @homepageURL  https://github.com/Common-Fool/Faphouse-cleaner
-// @supportURL   https://github.com/Common-Fool/Faphouse-cleaner/issues
-// @updateURL    https://raw.githubusercontent.com/Common-Fool/Faphouse-cleaner/main/faphouse-cleaner.user.js
-// @downloadURL  https://raw.githubusercontent.com/Common-Fool/Faphouse-cleaner/main/faphouse-cleaner.user.js
+// @homepageURL  https://github.com/Solo-Session/Faphouse-cleaner
+// @supportURL   https://github.com/Solo-Session/Faphouse-cleaner/issues
+// @updateURL    https://raw.githubusercontent.com/Solo-Session/Faphouse-cleaner/main/faphouse-cleaner.user.js
+// @downloadURL  https://raw.githubusercontent.com/Solo-Session/Faphouse-cleaner/main/faphouse-cleaner.user.js
 // @match        https://*.faphouse.com/*
 // @grant        GM_setValue
 // @grant        GM_getValue

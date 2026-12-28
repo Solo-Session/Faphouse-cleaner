@@ -14,7 +14,7 @@ A free, open-source userscript for Tampermonkey and Violentmonkey that cleans up
    - [Tampermonkey](https://www.tampermonkey.net/) (Chrome, Edge, Firefox, Safari, Opera)
    - [Violentmonkey](https://violentmonkey.github.io/) (Chrome, Edge, Firefox)
 2. Click this link to install the script:
-   **[faphouse-cleaner.user.js](https://raw.githubusercontent.com/Common-Fool/Faphouse-cleaner/main/faphouse-cleaner.user.js)**
+   **[faphouse-cleaner.user.js](https://raw.githubusercontent.com/Solo-Session/Faphouse-cleaner/main/faphouse-cleaner.user.js)**
 
    Or install it from [Sleazy Fork](https://sleazyfork.org/scripts/602359-faphouse-premium-video-hider), which is kept in sync with this repository.
 3. Confirm the installation in your userscript manager, then open [faphouse.com](https://faphouse.com).
@@ -109,11 +109,11 @@ If the script is useful to you, you can support its development:
 
 ## Notes
 
-- The script relies on FapHouse's page markup. If the site changes its layout, some filters may stop working until the script is updated. Please [open an issue](https://github.com/Common-Fool/Faphouse-cleaner/issues) if that happens.
+- The script relies on FapHouse's page markup. If the site changes its layout, some filters may stop working until the script is updated. Please [open an issue](https://github.com/Solo-Session/Faphouse-cleaner/issues) if that happens.
 
 ## Other scripts
 
-- [Pornhub Cleaner](https://github.com/Common-Fool/Pornhub-cleaner): the same idea for Pornhub. Hides watched, ignored, too short or too long videos and blocked channels, keeps its own watch history and makes thumbnails bigger.
+- [Pornhub Cleaner](https://github.com/Solo-Session/Pornhub-cleaner): the same idea for Pornhub. Hides watched, ignored, too short or too long videos and blocked channels, keeps its own watch history and makes thumbnails bigger.
 
 ## Changelog
 
